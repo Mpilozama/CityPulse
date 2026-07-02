@@ -1,0 +1,6 @@
+{
+  "name": "CityPulse AI",
+  "description": "An AI Municipal Operations Manager and dashboard for South African cities to verify citizen reports, generate work orders, and manage infrastructure response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
